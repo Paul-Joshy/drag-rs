@@ -1,0 +1,15 @@
+[package]
+name = "drag"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal terminal-native file drag source using Kitty OSC 72"
+license = "MIT"
+
+[dependencies]
+base64 = "0.22"
+crossterm = "0.29"
+hmac = "0.12"
+libc = "0.2"
+sha2 = "0.10"
+unicode-width = "0.2"
+url = "2.5"
